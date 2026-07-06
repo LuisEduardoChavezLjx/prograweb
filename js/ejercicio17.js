@@ -4,7 +4,6 @@ const botonAgregar = document.getElementById('agregarBtn');
 const listaTareas = document.getElementById('listaTareas');
 
 const CLAVE_STORAGE = 'tareas';
-
 const manejarTareas = (() => {
   let tareas = JSON.parse(localStorage.getItem(CLAVE_STORAGE)) || [];
   const guardarEnStorage = () => {
@@ -29,7 +28,6 @@ const manejarTareas = (() => {
   };
 
 })();
-
 const renderizarTareas = () => {
   listaTareas.innerHTML = '';
 
@@ -72,7 +70,6 @@ const renderizarTareas = () => {
 
 botonAgregar.addEventListener('click', () => {
   const texto = inputNuevaTarea.value.trim();
-
   if (texto === '') {
     Swal.fire({
       icon: 'error',
@@ -81,11 +78,8 @@ botonAgregar.addEventListener('click', () => {
     });
     return;
   }
-
   manejarTareas.agregarTarea(texto);
   renderizarTareas();
   inputNuevaTarea.value = '';
 });
-
-
 renderizarTareas();
