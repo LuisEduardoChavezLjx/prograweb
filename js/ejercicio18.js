@@ -1,7 +1,6 @@
 const input = document.getElementById('nuevoElemento');
 const botonAgregar = document.getElementById('agregarBtn');
 const lista = document.getElementById('lista');
-
 function agregarElemento() {
   const texto = input.value.trim(); 
   if (texto !== '') {
@@ -26,4 +25,5 @@ function agregarElemento() {
     alert('Escribe algo para agregar a la lista.');
   }
 }
+
 botonAgregar.addEventListener('click', agregarElemento);
