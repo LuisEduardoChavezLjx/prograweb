@@ -1,0 +1,27 @@
+    body {
+      background-color: #80aaea;
+    }
+
+    .tareas-card {
+      max-width: 500px;
+      margin: 60px auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      background-color: white;
+    }
+
+    #listaTareas {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .tarea-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      background-color: #f0f0f0;
+      margin-bottom: 8px;
+      border-radius: 6px;
+    }
