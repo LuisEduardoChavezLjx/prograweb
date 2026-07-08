@@ -22,7 +22,7 @@ function agregarElemento() {
     lista.appendChild(li);
     input.value = '';
   } else {
-    alert('Escribe algo para agregar a la lista.');
+    alert('Escribe algo ');
   }
 }
 
