@@ -30,9 +30,7 @@ const manejarTareas = (() => {
 })();
 const renderizarTareas = () => {
   listaTareas.innerHTML = '';
-
   const tareas = manejarTareas.obtenerTareas();
-
   tareas.forEach((tarea, indice) => {
     const li = document.createElement('li');
     li.classList.add('tarea-item');
